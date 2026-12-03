@@ -867,9 +867,9 @@ DESCRIPTION:Dieser Kalenderservice wird dir präsentiert von bundesliga.de\
  n\n\n\nSSV Jahn Regensburg vs. SC Preußen Münster\n\n\n\n\nAnbieter-Impr
  essum: https://www.bundesliga.com/de/bundesliga/info/impressum/\n\n\ncalov
  o Kalender entfernen? Anleitung: calovo.de/kalender-entfernen
-DTSTAMP:20261201T170559Z
+DTSTAMP:20261203T115811Z
 CREATED:20260708T150257Z
-LAST-MODIFIED:20261201T170559Z
+LAST-MODIFIED:20261203T115811Z
 BEGIN:VALARM
 TRIGGER:-P0DT1H0M0S
 ACTION:DISPLAY
@@ -889,9 +889,9 @@ DESCRIPTION:Dieser Kalenderservice wird dir präsentiert von bundesliga.de\
  n\n\n\nSC Preußen Münster vs. SV Meppen\n\n\n\n\nAnbieter-Impressum: htt
  ps://www.bundesliga.com/de/bundesliga/info/impressum/\n\n\ncalovo Kalender
   entfernen? Anleitung: calovo.de/kalender-entfernen
-DTSTAMP:20261201T170559Z
+DTSTAMP:20261203T115811Z
 CREATED:20260708T150301Z
-LAST-MODIFIED:20261201T170559Z
+LAST-MODIFIED:20261203T115811Z
 BEGIN:VALARM
 TRIGGER:-P0DT1H0M0S
 ACTION:DISPLAY
@@ -911,9 +911,9 @@ DESCRIPTION:Dieser Kalenderservice wird dir präsentiert von bundesliga.de\
  n\n\n\nF.C. Hansa Rostock vs. SC Preußen Münster\n\n\n\n\nAnbieter-Impre
  ssum: https://www.bundesliga.com/de/bundesliga/info/impressum/\n\n\ncalovo
   Kalender entfernen? Anleitung: calovo.de/kalender-entfernen
-DTSTAMP:20261201T170343Z
+DTSTAMP:20261203T115618Z
 CREATED:20260708T150307Z
-LAST-MODIFIED:20261201T170343Z
+LAST-MODIFIED:20261203T115618Z
 BEGIN:VALARM
 TRIGGER:-P0DT1H0M0S
 ACTION:DISPLAY
@@ -933,9 +933,9 @@ DESCRIPTION:Dieser Kalenderservice wird dir präsentiert von bundesliga.de\
  n\n\n\nSC Preußen Münster vs. FC Würzburger Kickers\n\n\n\n\nAnbieter-I
  mpressum: https://www.bundesliga.com/de/bundesliga/info/impressum/\n\n\nca
  lovo Kalender entfernen? Anleitung: calovo.de/kalender-entfernen
-DTSTAMP:20261201T170354Z
+DTSTAMP:20261203T115626Z
 CREATED:20260708T150317Z
-LAST-MODIFIED:20261201T170354Z
+LAST-MODIFIED:20261203T115626Z
 BEGIN:VALARM
 TRIGGER:-P0DT1H0M0S
 ACTION:DISPLAY
@@ -956,9 +956,9 @@ DESCRIPTION:Dieser Kalenderservice wird dir präsentiert von bundesliga.de\
  n\n\n\nSC Preußen Münster vs. SV Wehen Wiesbaden\n\n\n\n\nAnbieter-Impre
  ssum: https://www.bundesliga.com/de/bundesliga/info/impressum/\n\n\ncalovo
   Kalender entfernen? Anleitung: calovo.de/kalender-entfernen
-DTSTAMP:20261201T170601Z
+DTSTAMP:20261203T115813Z
 CREATED:20260708T150321Z
-LAST-MODIFIED:20261201T170601Z
+LAST-MODIFIED:20261203T115813Z
 BEGIN:VALARM
 TRIGGER:-P0DT1H0M0S
 ACTION:DISPLAY
@@ -980,9 +980,9 @@ DESCRIPTION:Dieser Kalenderservice wird dir präsentiert von bundesliga.de\
  ttps://www.bundesliga.com/de/bundesliga/info/impressum/\n\n\ncalovo Kalend
  er entfernen? Anleitung: calovo.de/kalender-entfernen
 X-MICROSOFT-CDO-ALLDAYEVENT:TRUE
-DTSTAMP:20261201T170410Z
+DTSTAMP:20261203T115639Z
 CREATED:20260708T150325Z
-LAST-MODIFIED:20261201T170410Z
+LAST-MODIFIED:20261203T115639Z
 BEGIN:VALARM
 TRIGGER:-P0DT1H0M0S
 ACTION:DISPLAY
@@ -1004,9 +1004,9 @@ DESCRIPTION:Dieser Kalenderservice wird dir präsentiert von bundesliga.de\
  https://www.bundesliga.com/de/bundesliga/info/impressum/\n\n\ncalovo Kalen
  der entfernen? Anleitung: calovo.de/kalender-entfernen
 X-MICROSOFT-CDO-ALLDAYEVENT:TRUE
-DTSTAMP:20261201T170415Z
+DTSTAMP:20261203T115643Z
 CREATED:20260708T150330Z
-LAST-MODIFIED:20261201T170415Z
+LAST-MODIFIED:20261203T115643Z
 BEGIN:VALARM
 TRIGGER:-P0DT1H0M0S
 ACTION:DISPLAY
@@ -1028,9 +1028,9 @@ DESCRIPTION:Dieser Kalenderservice wird dir präsentiert von bundesliga.de\
  //www.bundesliga.com/de/bundesliga/info/impressum/\n\n\ncalovo Kalender en
  tfernen? Anleitung: calovo.de/kalender-entfernen
 X-MICROSOFT-CDO-ALLDAYEVENT:TRUE
-DTSTAMP:20261201T170422Z
+DTSTAMP:20261203T115648Z
 CREATED:20260708T150334Z
-LAST-MODIFIED:20261201T170422Z
+LAST-MODIFIED:20261203T115648Z
 BEGIN:VALARM
 TRIGGER:-P0DT1H0M0S
 ACTION:DISPLAY
@@ -1052,9 +1052,9 @@ DESCRIPTION:Dieser Kalenderservice wird dir präsentiert von bundesliga.de\
  ttps://www.bundesliga.com/de/bundesliga/info/impressum/\n\n\ncalovo Kalend
  er entfernen? Anleitung: calovo.de/kalender-entfernen
 X-MICROSOFT-CDO-ALLDAYEVENT:TRUE
-DTSTAMP:20261201T170428Z
+DTSTAMP:20261203T115653Z
 CREATED:20260708T150339Z
-LAST-MODIFIED:20261201T170428Z
+LAST-MODIFIED:20261203T115653Z
 BEGIN:VALARM
 TRIGGER:-P0DT1H0M0S
 ACTION:DISPLAY
@@ -1076,9 +1076,9 @@ DESCRIPTION:Dieser Kalenderservice wird dir präsentiert von bundesliga.de\
   https://www.bundesliga.com/de/bundesliga/info/impressum/\n\n\ncalovo Kale
  nder entfernen? Anleitung: calovo.de/kalender-entfernen
 X-MICROSOFT-CDO-ALLDAYEVENT:TRUE
-DTSTAMP:20261201T170435Z
+DTSTAMP:20261203T115658Z
 CREATED:20260708T150344Z
-LAST-MODIFIED:20261201T170435Z
+LAST-MODIFIED:20261203T115658Z
 BEGIN:VALARM
 TRIGGER:-P0DT1H0M0S
 ACTION:DISPLAY
@@ -1100,9 +1100,9 @@ DESCRIPTION:Dieser Kalenderservice wird dir präsentiert von bundesliga.de\
  : https://www.bundesliga.com/de/bundesliga/info/impressum/\n\n\ncalovo Kal
  ender entfernen? Anleitung: calovo.de/kalender-entfernen
 X-MICROSOFT-CDO-ALLDAYEVENT:TRUE
-DTSTAMP:20261201T170441Z
+DTSTAMP:20261203T115706Z
 CREATED:20260708T150348Z
-LAST-MODIFIED:20261201T170441Z
+LAST-MODIFIED:20261203T115706Z
 BEGIN:VALARM
 TRIGGER:-P0DT1H0M0S
 ACTION:DISPLAY
@@ -1125,9 +1125,9 @@ DESCRIPTION:Dieser Kalenderservice wird dir präsentiert von bundesliga.de\
  tps://www.bundesliga.com/de/bundesliga/info/impressum/\n\n\ncalovo Kalende
  r entfernen? Anleitung: calovo.de/kalender-entfernen
 X-MICROSOFT-CDO-ALLDAYEVENT:TRUE
-DTSTAMP:20261201T170446Z
+DTSTAMP:20261203T115711Z
 CREATED:20260708T150352Z
-LAST-MODIFIED:20261201T170446Z
+LAST-MODIFIED:20261203T115711Z
 BEGIN:VALARM
 TRIGGER:-P0DT1H0M0S
 ACTION:DISPLAY
@@ -1149,9 +1149,9 @@ DESCRIPTION:Dieser Kalenderservice wird dir präsentiert von bundesliga.de\
  : https://www.bundesliga.com/de/bundesliga/info/impressum/\n\n\ncalovo Kal
  ender entfernen? Anleitung: calovo.de/kalender-entfernen
 X-MICROSOFT-CDO-ALLDAYEVENT:TRUE
-DTSTAMP:20261201T170451Z
+DTSTAMP:20261203T115716Z
 CREATED:20260708T150357Z
-LAST-MODIFIED:20261201T170451Z
+LAST-MODIFIED:20261203T115716Z
 BEGIN:VALARM
 TRIGGER:-P0DT1H0M0S
 ACTION:DISPLAY
@@ -1174,9 +1174,9 @@ DESCRIPTION:Dieser Kalenderservice wird dir präsentiert von bundesliga.de\
  essum: https://www.bundesliga.com/de/bundesliga/info/impressum/\n\n\ncalov
  o Kalender entfernen? Anleitung: calovo.de/kalender-entfernen
 X-MICROSOFT-CDO-ALLDAYEVENT:TRUE
-DTSTAMP:20261201T170452Z
+DTSTAMP:20261203T115717Z
 CREATED:20260708T150358Z
-LAST-MODIFIED:20261201T170452Z
+LAST-MODIFIED:20261203T115717Z
 BEGIN:VALARM
 TRIGGER:-P0DT1H0M0S
 ACTION:DISPLAY
@@ -1199,9 +1199,9 @@ DESCRIPTION:Dieser Kalenderservice wird dir präsentiert von bundesliga.de\
  s://www.bundesliga.com/de/bundesliga/info/impressum/\n\n\ncalovo Kalender 
  entfernen? Anleitung: calovo.de/kalender-entfernen
 X-MICROSOFT-CDO-ALLDAYEVENT:TRUE
-DTSTAMP:20261201T170458Z
+DTSTAMP:20261203T115722Z
 CREATED:20260708T150405Z
-LAST-MODIFIED:20261201T170458Z
+LAST-MODIFIED:20261203T115722Z
 BEGIN:VALARM
 TRIGGER:-P0DT1H0M0S
 ACTION:DISPLAY
@@ -1223,9 +1223,9 @@ DESCRIPTION:Dieser Kalenderservice wird dir präsentiert von bundesliga.de\
  ttps://www.bundesliga.com/de/bundesliga/info/impressum/\n\n\ncalovo Kalend
  er entfernen? Anleitung: calovo.de/kalender-entfernen
 X-MICROSOFT-CDO-ALLDAYEVENT:TRUE
-DTSTAMP:20261201T170508Z
+DTSTAMP:20261203T115727Z
 CREATED:20260708T150410Z
-LAST-MODIFIED:20261201T170508Z
+LAST-MODIFIED:20261203T115727Z
 BEGIN:VALARM
 TRIGGER:-P0DT1H0M0S
 ACTION:DISPLAY
@@ -1247,9 +1247,9 @@ DESCRIPTION:Dieser Kalenderservice wird dir präsentiert von bundesliga.de\
  ://www.bundesliga.com/de/bundesliga/info/impressum/\n\n\ncalovo Kalender e
  ntfernen? Anleitung: calovo.de/kalender-entfernen
 X-MICROSOFT-CDO-ALLDAYEVENT:TRUE
-DTSTAMP:20261201T170514Z
+DTSTAMP:20261203T115732Z
 CREATED:20260708T150414Z
-LAST-MODIFIED:20261201T170514Z
+LAST-MODIFIED:20261203T115732Z
 BEGIN:VALARM
 TRIGGER:-P0DT1H0M0S
 ACTION:DISPLAY
@@ -1271,9 +1271,9 @@ DESCRIPTION:Dieser Kalenderservice wird dir präsentiert von bundesliga.de\
  https://www.bundesliga.com/de/bundesliga/info/impressum/\n\n\ncalovo Kalen
  der entfernen? Anleitung: calovo.de/kalender-entfernen
 X-MICROSOFT-CDO-ALLDAYEVENT:TRUE
-DTSTAMP:20261201T170522Z
+DTSTAMP:20261203T115736Z
 CREATED:20260708T150419Z
-LAST-MODIFIED:20261201T170522Z
+LAST-MODIFIED:20261203T115736Z
 BEGIN:VALARM
 TRIGGER:-P0DT1H0M0S
 ACTION:DISPLAY
@@ -1295,9 +1295,9 @@ DESCRIPTION:Dieser Kalenderservice wird dir präsentiert von bundesliga.de\
  w.bundesliga.com/de/bundesliga/info/impressum/\n\n\ncalovo Kalender entfer
  nen? Anleitung: calovo.de/kalender-entfernen
 X-MICROSOFT-CDO-ALLDAYEVENT:TRUE
-DTSTAMP:20261201T170529Z
+DTSTAMP:20261203T115741Z
 CREATED:20260708T150424Z
-LAST-MODIFIED:20261201T170529Z
+LAST-MODIFIED:20261203T115741Z
 BEGIN:VALARM
 TRIGGER:-P0DT1H0M0S
 ACTION:DISPLAY
@@ -1319,9 +1319,9 @@ DESCRIPTION:Dieser Kalenderservice wird dir präsentiert von bundesliga.de\
  : https://www.bundesliga.com/de/bundesliga/info/impressum/\n\n\ncalovo Kal
  ender entfernen? Anleitung: calovo.de/kalender-entfernen
 X-MICROSOFT-CDO-ALLDAYEVENT:TRUE
-DTSTAMP:20261201T170530Z
+DTSTAMP:20261203T115742Z
 CREATED:20260708T150425Z
-LAST-MODIFIED:20261201T170530Z
+LAST-MODIFIED:20261203T115742Z
 BEGIN:VALARM
 TRIGGER:-P0DT1H0M0S
 ACTION:DISPLAY
@@ -1344,9 +1344,9 @@ DESCRIPTION:Dieser Kalenderservice wird dir präsentiert von bundesliga.de\
  www.bundesliga.com/de/bundesliga/info/impressum/\n\n\ncalovo Kalender entf
  ernen? Anleitung: calovo.de/kalender-entfernen
 X-MICROSOFT-CDO-ALLDAYEVENT:TRUE
-DTSTAMP:20261201T170537Z
+DTSTAMP:20261203T115747Z
 CREATED:20260708T150431Z
-LAST-MODIFIED:20261201T170537Z
+LAST-MODIFIED:20261203T115747Z
 BEGIN:VALARM
 TRIGGER:-P0DT1H0M0S
 ACTION:DISPLAY
@@ -1368,9 +1368,9 @@ DESCRIPTION:Dieser Kalenderservice wird dir präsentiert von bundesliga.de\
   https://www.bundesliga.com/de/bundesliga/info/impressum/\n\n\ncalovo Kale
  nder entfernen? Anleitung: calovo.de/kalender-entfernen
 X-MICROSOFT-CDO-ALLDAYEVENT:TRUE
-DTSTAMP:20261201T170541Z
+DTSTAMP:20261203T115751Z
 CREATED:20260708T150435Z
-LAST-MODIFIED:20261201T170541Z
+LAST-MODIFIED:20261203T115751Z
 BEGIN:VALARM
 TRIGGER:-P0DT1H0M0S
 ACTION:DISPLAY
@@ -1392,9 +1392,9 @@ DESCRIPTION:Dieser Kalenderservice wird dir präsentiert von bundesliga.de\
  sum: https://www.bundesliga.com/de/bundesliga/info/impressum/\n\n\ncalovo 
  Kalender entfernen? Anleitung: calovo.de/kalender-entfernen
 X-MICROSOFT-CDO-ALLDAYEVENT:TRUE
-DTSTAMP:20261201T170545Z
+DTSTAMP:20261203T115755Z
 CREATED:20260708T150439Z
-LAST-MODIFIED:20261201T170545Z
+LAST-MODIFIED:20261203T115755Z
 BEGIN:VALARM
 TRIGGER:-P0DT1H0M0S
 ACTION:DISPLAY
