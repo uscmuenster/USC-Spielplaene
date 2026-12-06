@@ -29,29 +29,6 @@ RRULE:FREQ=YEARLY;INTERVAL=1;BYMONTH=10;BYDAY=-1SU
 END:STANDARD
 END:VTIMEZONE
 BEGIN:VEVENT
-UID:685e8d8482bf2@7477.calovo
-DTSTART;TZID=Europe/Berlin:20251205T183000
-SEQUENCE:0
-TRANSP:TRANSPARENT
-STATUS:CONFIRMED
-DTEND;TZID=Europe/Berlin:20251205T203000
-LOCATION:LVM-Preußenstadion
-SUMMARY:SC Preußen Münster - Hannover 96 | 2. Bundesliga | 15. Spieltag
-DESCRIPTION:Dieser Kalenderservice wird dir präsentiert von bundesliga.de\
- n\n15. Spieltag\n\n\n\n\nAnbieter-Impressum: https://www.bundesliga.com/de
- /bundesliga/info/impressum/\n\n\ncalovo Kalender entfernen? Anleitung: cal
- ovo.de/kalender-entfernen
-DTSTAMP:20251205T110035Z
-CREATED:20250627T122436Z
-LAST-MODIFIED:20251205T110035Z
-BEGIN:VALARM
-TRIGGER:-P0DT1H0M0S
-ACTION:DISPLAY
-DESCRIPTION:Reminder: SC Preußen Münster - Hannover 96 | 2. Bundesliga | 
- 15. Spieltag
-END:VALARM
-END:VEVENT
-BEGIN:VEVENT
 UID:685e8d8ca69cf@7477.calovo
 DTSTART;TZID=Europe/Berlin:20251214T133000
 SEQUENCE:0
