@@ -1,0 +1,130 @@
+{
+  "last_attempt": "2026-12-11T07:30:59+00:00",
+  "sources": {
+    "Spielplan_1._Bundesliga_Frauen.csv": {
+      "team": "USC1",
+      "competition": "VBL",
+      "last_success": "2026-12-11T07:31:00+00:00",
+      "status": "current"
+    },
+    "Spielplan_2._Bundesliga_Frauen_Nord.csv": {
+      "team": "USC2",
+      "competition": "2.BLFN",
+      "last_success": "2026-12-11T07:31:01+00:00",
+      "status": "current"
+    },
+    "Spielplan_Oberliga_2_Frauen.csv": {
+      "team": "USC3",
+      "competition": "OL",
+      "last_success": null,
+      "error": "HTTP Error 403: Forbidden",
+      "http_status": 403,
+      "response_headers": {
+        "Server": "CloudFront",
+        "Content-Type": "text/html",
+        "Via": "1.1 a1a074529ccb9ea97acd7d95c506f336.cloudfront.net (CloudFront)",
+        "X-Cache": "Error from cloudfront"
+      },
+      "status": "cached"
+    },
+    "Spielplan_Bezirksliga_14_Frauen.csv": {
+      "team": "USC4/USC5",
+      "competition": "BL",
+      "last_success": null,
+      "error": "HTTP Error 403: Forbidden",
+      "http_status": 403,
+      "response_headers": {
+        "Server": "CloudFront",
+        "Content-Type": "text/html",
+        "Via": "1.1 a1a074529ccb9ea97acd7d95c506f336.cloudfront.net (CloudFront)",
+        "X-Cache": "Error from cloudfront"
+      },
+      "status": "cached"
+    },
+    "Spielplan_Bezirksklasse_26_Frauen.csv": {
+      "team": "USC6",
+      "competition": "BK",
+      "last_success": null,
+      "error": "HTTP Error 403: Forbidden",
+      "http_status": 403,
+      "response_headers": {
+        "Server": "CloudFront",
+        "Content-Type": "text/html",
+        "Via": "1.1 61bbe72b71f7b857c695c31fdeb7b3a6.cloudfront.net (CloudFront)",
+        "X-Cache": "Error from cloudfront"
+      },
+      "status": "cached"
+    },
+    "Spielplan_NRW-Liga_wU18.csv": {
+      "team": "USC-U18-1",
+      "competition": "NRW-Liga wU18",
+      "last_success": null,
+      "error": "HTTP Error 403: Forbidden",
+      "http_status": 403,
+      "response_headers": {
+        "Server": "CloudFront",
+        "Content-Type": "text/html",
+        "Via": "1.1 4a91a321d4c2ab7334c6f285093956ae.cloudfront.net (CloudFront)",
+        "X-Cache": "Error from cloudfront"
+      },
+      "status": "cached"
+    },
+    "Spielplan_Oberliga_6_wU18.csv": {
+      "team": "USC-U18-2",
+      "competition": "OL6 wU18",
+      "last_success": null,
+      "error": "HTTP Error 403: Forbidden",
+      "http_status": 403,
+      "response_headers": {
+        "Server": "CloudFront",
+        "Content-Type": "text/html",
+        "Via": "1.1 5988b4ae4648c0fec3c60a3cca580092.cloudfront.net (CloudFront)",
+        "X-Cache": "Error from cloudfront"
+      },
+      "status": "cached"
+    },
+    "Spielplan_NRW-Liga_wU16.csv": {
+      "team": "USC-U16-1",
+      "competition": "NRW-Liga wU16",
+      "last_success": null,
+      "error": "HTTP Error 403: Forbidden",
+      "http_status": 403,
+      "response_headers": {
+        "Server": "CloudFront",
+        "Content-Type": "text/html",
+        "Via": "1.1 4a9f56098c7d51e12b8d2ac77b6f1bcc.cloudfront.net (CloudFront)",
+        "X-Cache": "Error from cloudfront"
+      },
+      "status": "cached"
+    },
+    "Spielplan_Oberliga_4_wU14.csv": {
+      "team": "USC-U14-1/USC-U14-2",
+      "competition": "OL4 wU14",
+      "last_success": null,
+      "error": "HTTP Error 403: Forbidden",
+      "http_status": 403,
+      "response_headers": {
+        "Server": "CloudFront",
+        "Content-Type": "text/html",
+        "Via": "1.1 ea0f86c249e022d5015ce79f54e723d0.cloudfront.net (CloudFront)",
+        "X-Cache": "Error from cloudfront"
+      },
+      "status": "cached"
+    },
+    "Spielplan_Oberliga_5_wU13.csv": {
+      "team": "USC-U13-1/USC-U13-2",
+      "competition": "OL5 wU13",
+      "last_success": null,
+      "error": "HTTP Error 403: Forbidden",
+      "http_status": 403,
+      "response_headers": {
+        "Server": "CloudFront",
+        "Content-Type": "text/html",
+        "Via": "1.1 086e2cd5d94fa729de58c51b5666e0e4.cloudfront.net (CloudFront)",
+        "X-Cache": "Error from cloudfront"
+      },
+      "status": "cached"
+    }
+  },
+  "complete": false
+}
