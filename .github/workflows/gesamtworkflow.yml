@@ -1,138 +1,59 @@
-name: 📥 Gesamtworkflow Spielplan2526
+name: USC-Spielpläne aktualisieren
 
 on:
   workflow_dispatch:
   schedule:
-    # Wochenende (Samstag=6, Sonntag=0): alle 6 Stunden
-    - cron: '0 */6 * * 6,0'
-    # Wochentage (Montag–Freitag): alle 12 Stunden
-    - cron: '0 */12 * * 1-5'
+    # UTC: werktags 06:17, Wochenende 06:17 und 18:17.
+    - cron: '17 6 * * 1-5'
+    - cron: '17 6,18 * * 0,6'
 
-# verhindert überlappende Läufe
+permissions:
+  contents: write
+
 concurrency:
-  group: pipeline
-  cancel-in-progress: true
+  group: pipeline-${{ github.ref }}
+  cancel-in-progress: false
 
 jobs:
   pipeline:
     runs-on: ubuntu-latest
-
+    timeout-minutes: 20
     steps:
-      # =========================
-      # BLOCK 1: ICS herunterladen
-      # =========================
-      - name: 📥 Repository klonen (mit Schreibzugriff)
+      - name: Repository auschecken
         uses: actions/checkout@v4
         with:
           token: ${{ secrets.GH_PAT }}
+          fetch-depth: 0
 
-      - name: 🧹 Ordner csv_Baskets leeren
-        run: |
-          mkdir -p csv_Baskets
-          rm -f csv_Baskets/*
-
-      - name: 🌐 Baskets-Kalender (ICS) herunterladen
-        run: curl -L "https://api.2basketballbundesliga.de/cal/562" -o csv_Baskets/Baskets_2526.ics
-
-      - name: 🌐 Preußen Münster-Kalender (ICS) herunterladen
-        run: |
-          curl -L "http://i.cal.to/ical/7477/bundesliga/sc-preussen-muenster/7dc6da48.a8ea1dd5-20526fdc.ics" \
-            -o csv_Baskets/Preussen_2526.ics || echo "⚠️ Preußen-ICS nicht erreichbar"
-
-      - name: 🔁 Commit & Push ICS
-        run: |
-          git config user.name "github-actions"
-          git config user.email "actions@github.com"
-          git add csv_Baskets
-          git commit -m "📥 ICS-Dateien aktualisiert" || echo "nichts zu committen"
-          git pull --rebase
-          git push
-
-      - name: ⏱️ Pause nach ICS
-        run: sleep 10
-
-      # =========================
-      # Python Setup
-      # =========================
-      - name: 🐍 Python einrichten
+      - name: Python einrichten
         uses: actions/setup-python@v5
         with:
           python-version: '3.10'
 
-      - name: 📦 Abhängigkeiten installieren
-        run: pip install pandas pytz
+      - name: Abhängigkeiten installieren
+        run: python -m pip install pandas pytz
 
-      # ===========================================
-      # BLOCK 2: Volleyball-CSV herunterladen
-      # ===========================================
-      - name: 📁 Verzeichnis csvdata vorbereiten
-        run: mkdir -p csvdata
+      - name: Unit-Tests ausführen
+        run: python -m unittest discover -p 'test_*.py'
 
-      - name: 🌐 Volleyball-Spielpläne aus zentraler CSV laden
+      - name: Volleyball-Spielpläne herunterladen
         run: python download_volleyball_csv.py
 
-      - name: 🔁 Commit & Push CSV
+      - name: HTML, CSV und ICS generieren
         run: |
-          git config user.name "github-actions"
-          git config user.email "actions@github.com"
-          git add csvdata
-          git commit -m "📊 Volleyball-Spielpläne aktualisiert" || echo "nichts zu committen"
-          git pull --rebase
-          git push
-
-      - name: ⏱️ Pause nach CSV
-        run: sleep 10
-
-      # =================================
-      # BLOCK 3: Baskets CSV aus ICS
-      # =================================
-      - name: 🛠 Baskets CSV erzeugen
-        run: python baskets_csv.py
-
-      - name: 🔁 Commit & Push Baskets CSV
-        run: |
-          git config user.name "github-actions"
-          git config user.email "actions@github.com"
-          git add csv_Baskets/Baskets_2526_Heimspiele.csv
-          git commit -m "🏀 Baskets CSV aktualisiert" || echo "nichts zu committen"
-          git pull --rebase
-          git push
-
-      - name: ⏱️ Pause
-        run: sleep 10
-
-      # =================================
-      # BLOCK 4: Preußen CSV aus ICS
-      # =================================
-      - name: 🛠 Preußen CSV erzeugen
-        run: python preussen_csv.py
-
-      - name: 🔁 Commit & Push Preußen CSV
-        run: |
-          git config user.name "github-actions"
-          git config user.email "actions@github.com"
-          git add csv_Baskets/Preussen_2526_Heimspiele.csv
-          git commit -m "⚽ Preußen CSV aktualisiert" || echo "nichts zu committen"
-          git pull --rebase
-          git push
-
-      - name: ⏱️ Pause
-        run: sleep 10
-
-      # =====================================
-      # BLOCK 5: HTML & ICS generieren
-      # =====================================
-      - name: 🛠 HTML & ICS generieren
-        run: |
-          python usc_baskets_preussen.py
           python usc_spielplan.py
+          python generate_csv.py
           python usc_spielplan_ics.py
 
-      - name: 🔁 Commit & Push HTML
+      - name: Änderungen gemeinsam veröffentlichen
         run: |
           git config user.name "github-actions"
           git config user.email "actions@github.com"
-          git add docs/
-          git commit -m "📅 Spielplan HTML & ICS aktualisiert" || echo "nichts zu committen"
-          git pull --rebase
-          git push
+          git add -- csvdata/ docs/
+          if git diff --cached --quiet; then
+            echo "Keine Änderungen vorhanden."
+            exit 0
+          fi
+          git commit -m "USC-Spielpläne aktualisiert"
+          git pull --rebase origin "$GITHUB_REF_NAME"
+          git push origin "HEAD:$GITHUB_REF_NAME"

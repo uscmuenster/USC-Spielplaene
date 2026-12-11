@@ -4,59 +4,13 @@ import pandas as pd
 import os
 import unicodedata
 
+from csv_utils import read_semicolon_csv
 from team_config import get_csv_files
 from usc_team_names import get_usc_team, replace_usc_names
 
 
 def load_csv_robust(file_path):
-
-    with open(file_path, "r", encoding="utf-8", errors="ignore") as f:
-        head = f.read(1000).lower()
-
-    if "<html" in head or "doctype" in head:
-        raise RuntimeError(f"❌ Keine gültige CSV (HTML erhalten): {file_path}")
-
-    last_error = None
-
-    for encoding in ("utf-8-sig", "cp1252", "latin1"):
-
-        try:
-            df = pd.read_csv(
-                file_path,
-                sep=";",
-                encoding=encoding,
-                engine="python",
-                quoting=3,
-                on_bad_lines="skip"
-            )
-            break
-
-        except UnicodeDecodeError as exc:
-            last_error = exc
-
-    else:
-        print(f"⚠️ Encoding-Fallback für {file_path.name}: {last_error}")
-        df = pd.read_csv(
-            file_path,
-            sep=";",
-            encoding="utf-8-sig",
-            encoding_errors="replace",
-            engine="python",
-            quoting=3,
-            on_bad_lines="skip",
-        )
-
-    df.columns = (
-        df.columns.astype(str)
-        .str.replace("\ufeff", "", regex=False)
-        .str.replace('"', "", regex=False)
-        .str.strip()
-    )
-
-    df = df.loc[:, ~df.columns.str.contains("^Unnamed")]
-    df = df.dropna(axis=1, how="all")
-
-    return df
+    return read_semicolon_csv(file_path)
 
 
 def normalize_search_text(value):
@@ -124,7 +78,11 @@ for file, team_code in csv_files:
         text = " ".join(normalize_search_text(row.get(f, "")) for f in fields)
         return "usc munster" in text or "usc muenster" in text
 
-    df = df[df.apply(contains_usc, axis=1)]
+    if df.empty:
+        continue
+    df = df.loc[df.apply(contains_usc, axis=1)].copy()
+    if df.empty:
+        continue
 
     df["USC_Team"] = df.apply(lambda row: get_usc_team(row, team_code), axis=1)
 
@@ -133,6 +91,9 @@ for file, team_code in csv_files:
 
     dfs.append(df)
 
+
+if not dfs:
+    raise RuntimeError("Keine USC-Spiele zur CSV-Erstellung gefunden")
 
 df_all = pd.concat(dfs, ignore_index=True)
 
@@ -160,7 +121,7 @@ df_all["Tag"] = df_all["Datum_DT"].dt.day_name().map(tage_map)
 
 def format_uhrzeit(uhr):
 
-    if uhr == "00:00:00":
+    if uhr in ("00:00:00", "00:00"):
         return "???"
 
     try:
@@ -194,3 +155,4 @@ try:
     print(f"✅ CSV-Datei erfolgreich gespeichert unter: {csv_path.resolve()}")
 except Exception as e:
     print("❌ Fehler beim Schreiben der CSV-Datei:", e)
+    raise
