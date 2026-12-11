@@ -85,6 +85,21 @@ def main() -> None:
             status.update(status="current", last_success=utc_now())
         except (HTTPError, URLError, OSError, ValueError, csv.Error) as exc:
             status["error"] = str(exc)
+            if isinstance(exc, HTTPError):
+                status["http_status"] = exc.code
+                # Nur ausgewählte Diagnose-Header, keine Cookies oder Tokens.
+                headers = {
+                    name: exc.headers.get(name)
+                    for name in ("Server", "Content-Type", "Retry-After",
+                                 "Via", "CF-Mitigated", "CF-Ray", "X-Cache",
+                                 "X-Sucuri-Block")
+                    if exc.headers and exc.headers.get(name)
+                }
+                status["response_headers"] = headers
+                print(f"HTTP-Diagnose {label}: {exc.code}; "
+                      f"Header: {json.dumps(headers, ensure_ascii=False)}", flush=True)
+                if exc.fp is not None:
+                    exc.close()
             try:
                 validate_csv(target.read_bytes())
             except (OSError, ValueError, csv.Error):
