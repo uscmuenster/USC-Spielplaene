@@ -1,5 +1,5 @@
 {
-  "last_attempt": "2026-12-26T21:54:28+00:00",
+  "last_attempt": "2026-12-27T13:24:53+00:00",
   "sources": {
     "Spielplan_1._Bundesliga_Frauen.csv": {
       "team": "USC1",
@@ -10,7 +10,7 @@
       "response_headers": {
         "Server": "CloudFront",
         "Content-Type": "text/html",
-        "Via": "1.1 00589982e59af84081227114cb2c375c.cloudfront.net (CloudFront)",
+        "Via": "1.1 e71ab653feb8332f51edf19089ecf9fc.cloudfront.net (CloudFront)",
         "X-Cache": "Error from cloudfront"
       },
       "status": "cached"
@@ -24,7 +24,7 @@
       "response_headers": {
         "Server": "CloudFront",
         "Content-Type": "text/html",
-        "Via": "1.1 c3fdd0860ca266b760a9def19cd06c16.cloudfront.net (CloudFront)",
+        "Via": "1.1 2b7c8ceb84f453714fcea5cf4f7202c8.cloudfront.net (CloudFront)",
         "X-Cache": "Error from cloudfront"
       },
       "status": "cached"
@@ -38,7 +38,7 @@
       "response_headers": {
         "Server": "CloudFront",
         "Content-Type": "text/html",
-        "Via": "1.1 25d52f1ba58083b833fe0614f4b33b98.cloudfront.net (CloudFront)",
+        "Via": "1.1 e6c353101750d150139bda8d95719802.cloudfront.net (CloudFront)",
         "X-Cache": "Error from cloudfront"
       },
       "status": "cached"
@@ -52,7 +52,7 @@
       "response_headers": {
         "Server": "CloudFront",
         "Content-Type": "text/html",
-        "Via": "1.1 37c91ab295cae8df43e138885f56706a.cloudfront.net (CloudFront)",
+        "Via": "1.1 31113f2f23c4ce8a8af1d88a37137806.cloudfront.net (CloudFront)",
         "X-Cache": "Error from cloudfront"
       },
       "status": "cached"
@@ -66,7 +66,7 @@
       "response_headers": {
         "Server": "CloudFront",
         "Content-Type": "text/html",
-        "Via": "1.1 d70b90489eb2f886363afa4df5fbbc84.cloudfront.net (CloudFront)",
+        "Via": "1.1 a01680a1fee7e35f1738191420d98822.cloudfront.net (CloudFront)",
         "X-Cache": "Error from cloudfront"
       },
       "status": "cached"
@@ -80,7 +80,7 @@
       "response_headers": {
         "Server": "CloudFront",
         "Content-Type": "text/html",
-        "Via": "1.1 0346ce001870d6b715406f7d48c2a0ee.cloudfront.net (CloudFront)",
+        "Via": "1.1 3f95374273631adbfd8e0d0a9f6d7b64.cloudfront.net (CloudFront)",
         "X-Cache": "Error from cloudfront"
       },
       "status": "cached"
@@ -94,7 +94,7 @@
       "response_headers": {
         "Server": "CloudFront",
         "Content-Type": "text/html",
-        "Via": "1.1 37c91ab295cae8df43e138885f56706a.cloudfront.net (CloudFront)",
+        "Via": "1.1 6f067a3fd6e721a7db2a2901701a65d8.cloudfront.net (CloudFront)",
         "X-Cache": "Error from cloudfront"
       },
       "status": "cached"
@@ -108,7 +108,7 @@
       "response_headers": {
         "Server": "CloudFront",
         "Content-Type": "text/html",
-        "Via": "1.1 30b00cb975432e84bcc7b58f21d34a50.cloudfront.net (CloudFront)",
+        "Via": "1.1 ea0f86c249e022d5015ce79f54e723d0.cloudfront.net (CloudFront)",
         "X-Cache": "Error from cloudfront"
       },
       "status": "cached"
@@ -122,7 +122,7 @@
       "response_headers": {
         "Server": "CloudFront",
         "Content-Type": "text/html",
-        "Via": "1.1 adc8a1cefd4b8a4096f2a816bf10098c.cloudfront.net (CloudFront)",
+        "Via": "1.1 31341771a4bfa40d7b1f61883ffb56c6.cloudfront.net (CloudFront)",
         "X-Cache": "Error from cloudfront"
       },
       "status": "cached"
@@ -136,7 +136,7 @@
       "response_headers": {
         "Server": "CloudFront",
         "Content-Type": "text/html",
-        "Via": "1.1 7afb03828af3b7a61fd0b35f32c9822a.cloudfront.net (CloudFront)",
+        "Via": "1.1 31341771a4bfa40d7b1f61883ffb56c6.cloudfront.net (CloudFront)",
         "X-Cache": "Error from cloudfront"
       },
       "status": "cached"
